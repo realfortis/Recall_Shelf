@@ -1,0 +1,38 @@
+const paths = {
+  logo:'<rect x="5" y="7" width="13" height="12" rx="2"/><path d="M8 4h10a2 2 0 0 1 2 2v9M9 13h5m-2.5-2.5v5"/>',
+  home:'<path d="m3 10 9-7 9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 21v-7h6v7"/>',
+  layers:'<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>',
+  cards:'<rect x="3" y="6" width="14" height="13" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v10M7 11h6m-6 4h4"/>',
+  chart:'<path d="M4 4v16h16M8 16v-4m5 4V6m5 10v-7"/>',
+  upload:'<path d="M12 16V4m-5 5 5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/>',
+  settings:'<circle cx="12" cy="12" r="3"/><path d="m10 3-.6 2.2-2 .9-2-.8-1.6 1.6.8 2-.9 2L2 11v2l1.7.6.9 2-.8 2 1.6 1.6 2-.8 2 .9L10 21h3l.6-2.7 2-.9 2 .8 1.6-1.6-.8-2 .9-2L22 13v-2l-2.7-.6-.9-2 .8-2-1.6-1.6-2 .8-2-.9L13 3z"/>',
+  cloud:'<path d="M7 19a4.5 4.5 0 0 1-.7-8.9 5.8 5.8 0 0 1 11.1-1.5A5.2 5.2 0 0 1 17 19z"/><path d="m9.5 14 1.8 1.8 3.3-3.3"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>', play:'<path d="m8 5 12 7-12 7z" fill="currentColor" stroke-width="0"/>',
+  bolt:'<path d="m13 2-9 12h7l-1 8 10-12h-7z"/>', clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  spark:'<path d="M12 2c.9 6 4 9.1 10 10-6 .9-9.1 4-10 10C11.1 16 8 12.9 2 12c6-.9 9.1-4 10-10z"/>',
+  check:'<path d="m5 12 4 4L19 6"/>', target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+  flame:'<path d="M12 22a7 7 0 0 0 7-7c0-4-2.5-6.8-4-8-.2 2-1.3 3.1-2 3.5C13 7 11 4 9 2c.3 4.1-2 6.8-3 8.8A9 9 0 0 0 5 15a7 7 0 0 0 7 7Z"/><path d="M12 22a3 3 0 0 0 3-3c0-1.8-1-3.3-2-4-.3 1.4-1.2 2-2 2.7-.6.5-1 1.2-1 2.3a2 2 0 0 0 2 2Z"/>',
+  calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 4h2m4 0h2m-8 3h2"/>',
+  language:'<path d="M3 5h12M9 3v2m4 0c-1 5-4.5 8.5-9 11m2-8c1.2 3 4.3 5.7 7 7m1 5 4-9 4 9m-6.6-2h5.2"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/>',
+  flask:'<path d="M9 3h6m-5 0v6l-5.5 8.5A2.2 2.2 0 0 0 6.4 21h11.2a2.2 2.2 0 0 0 1.9-3.5L14 9V3m-6 12h8m-5 3h.1m4 0h.1"/>',
+  design:'<path d="m12 3 9 9-9 9-9-9z"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.5"/>',
+  dots:'<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',
+  search:'<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/>',
+  close:'<path d="m5 5 14 14M19 5 5 19"/>', chevron:'<path d="m6 9 6 6 6-6"/>',
+  back:'<path d="m14 6-6 6 6 6"/>', user:'<circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/>',
+  menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',
+  filter:'<path d="M4 7h16M7 12h10m-7 5h4"/><circle cx="8" cy="7" r="2" fill="white"/><circle cx="15" cy="12" r="2" fill="white"/>',
+  undo:'<path d="M8 5 3 10l5 5m-5-5h12a5 5 0 0 1 0 10h-3"/>',
+  flag:'<path d="M5 22V3m0 1c5-4 9 4 14 0v10c-5 4-9-4-14 0"/>',
+  download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>',
+  edit:'<path d="m14 5 5 5M4 20l5-1L21 7l-5-5L4 14z"/>',
+  pause:'<path d="M9 5v14m6-14v14"/>',
+  audio:'<path d="M4 9h4l5-4v14l-5-4H4zm12 0a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10"/>',
+  book:'<path d="M3 5h5a4 4 0 0 1 4 4v12a5 5 0 0 0-4-2H3zm18 0h-5a4 4 0 0 0-4 4v12a5 5 0 0 1 4-2h5z"/>',
+  file:'<path d="M6 3h8l4 4v14H6zm8 0v5h5M9 12h6m-6 4h6"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8v.1"/>'
+};
+export function icon(name,size=20) {
+  return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(paths[name]||paths.cards)+'</svg>';
+}
